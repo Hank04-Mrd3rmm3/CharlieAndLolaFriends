@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--  -->
+    <!-- Primary Meta Tags -->
+    <title>Friends TV series - Alamin</title>
+    <meta name="title" content="Friends TV series - Alamin" />
+    <meta
+      name="description"
+      content="Explore and watch episodes of the iconic 'Friends' TV series on this ad-free, user-friendly website. Enjoy a seamless viewing experience without interruptions. Built using HTML, CSS, and JavaScript."
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://friends-tv-series-alamin.netlify.app"
+    />
+    <meta property="og:title" content="Friends TV series - Alamin" />
+    <meta
+      property="og:description"
+      content="Explore and watch episodes of the iconic 'Friends' TV series on this ad-free, user-friendly website. Enjoy a seamless viewing experience without interruptions. Built using HTML, CSS, and JavaScript."
+    />
+    <meta
+      property="og:image"
+      content="https://raw.githubusercontent.com/CodeWithAlamin/Friends-TvSeries-Site/main/screenshots/friends-tv-series-preview-CodeWithAlamin.jpg"
+    />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://friends-tv-series-alamin.netlify.app"
+    />
+    <meta property="twitter:title" content="Friends TV series - Alamin" />
+    <meta
+      property="twitter:description"
+      content="Explore and watch episodes of the iconic 'Friends' TV series on this ad-free, user-friendly website. Enjoy a seamless viewing experience without interruptions. Built using HTML, CSS, and JavaScript."
+    />
+    <meta
+      property="twitter:image"
+      content="https://raw.githubusercontent.com/CodeWithAlamin/Friends-TvSeries-Site/main/screenshots/friends-tv-series-preview-CodeWithAlamin.jpg"
+    />
+
+    <!-- Optional -->
+    <meta name="author" content="Alamin, CodeWithAlamin" />
+    <meta
+      name="keywords"
+      content="Friends TV series, Watch episodes online, Free streaming, Vanilla JS website, Web development project, Fan-made website, streaming website, CodeWithAlamin, Alamin"
+    />
+
+    <!-- SEO additions -->
+    <link
+      rel="canonical"
+      href="https://friends-tv-series-alamin.netlify.app/"
+    />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- JSON-LD structured data: WebSite + Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://friends-tv-series-alamin.netlify.app/#website",
+            "url": "https://friends-tv-series-alamin.netlify.app/",
+            "name": "Friends TV series - Alamin",
+            "description": "Watch Friends episodes in a clean, ad-free interface. Personal project by Alamin (CodeWithAlamin).",
+            "publisher": {
+              "@type": "Person",
+              "name": "Alamin",
+              "url": "https://github.com/CodeWithAlamin",
+              "sameAs": [
+                "https://github.com/CodeWithAlamin",
+                "https://www.linkedin.com/in/CodeWithAlamin",
+                "https://twitter.com/CodeWithAlamin"
+              ]
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://friends-tv-series-alamin.netlify.app/#person",
+            "name": "Alamin",
+            "url": "https://github.com/CodeWithAlamin",
+            "sameAs": [
+              "https://github.com/CodeWithAlamin",
+              "https://www.linkedin.com/in/CodeWithAlamin",
+              "https://twitter.com/CodeWithAlamin"
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link
+      rel="sitemap"
+      type="application/xml"
+      title="Sitemap"
+      href="/sitemap.xml"
+    />
+
+    <!--  -->
+
+    <link
+      rel="shortcut icon"
+      href="./images/friends-favicon.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./sass/main.scss" />
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="header-contents">
+          <a href="#home" class="logo"
+            ><img src="./images/friends-logo.png" alt="Friends Tv Series logo"
+          /></a>
+
+          <!--  -->
+
+          <!--  -->
+
+          <nav class="nav">
+            <ul class="nav-links">
+              <li><a class="nav-link nav-anchor" href="#home">Home</a></li>
+              <li>
+                <label class="sr-only" for="season-nav">Select Season</label>
+                <select class="nav-anchor" name="seasons" id="season-nav">
+                  <option selected value="default">Select season</option>
+                  <option value="season-1">Season 1</option>
+                  <option value="season-2">Season 2</option>
+                  <option value="season-3">Season 3</option>
+                  <option value="season-4">Season 4</option>
+                  <option value="season-5">Season 5</option>
+                  <option value="season-6">Season 6</option>
+                  <option value="season-7">Season 7</option>
+                  <option value="season-8">Season 8</option>
+                  <option value="season-9">Season 9</option>
+                  <option value="season-10">Season 10</option>
+                </select>
+              </li>
+              <li><a class="nav-link nav-anchor" href="#about">About</a></li>
+            </ul>
+          </nav>
+
+          <input
+            id="dark-mode-toggle"
+            class="dark-mode-toggle"
+            type="checkbox"
+          />
+
+          <div class="hamburger-menu">
+            <img src="/images/bars-solid.svg" alt="Nav menu icon" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <h1 class="sr-only">Watch Friends Episodes for free without ads</h1>
+      <!--  -->
+      <div id="App"></div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-contents">
+          <div class="my-info">
+            <div class="my-photo">
+              <img src="./images/my-photo.webp" alt="Alamin's photo" />
+            </div>
+            <span
+              >Developed by
+              <em
+                ><a href="https://github.com/CodeWithAlamin" target="_blank"
+                  >Alamin</a
+                ></em
+              ></span
+            >
+          </div>
+
+          <p class="copyright">
+            &copy;
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            Alamin
+          </p>
+
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/CodeWithAlamin"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              ><img src="./images/linkedin.svg" alt="Linkedin logo"
+            /></a>
+            <a
+              href="https://twitter.com/CodeWithAlamin"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img src="./images/square-twitter.svg" alt="Twitter logo"
+            /></a>
+            <a
+              href="https://github.com/CodeWithAlamin"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img src="./images/square-github.svg" alt="GitHub logo"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

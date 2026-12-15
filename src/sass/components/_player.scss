@@ -1,0 +1,118 @@
+.video-section {
+  padding: 1rem;
+
+  .video-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 0.5rem;
+    background-color: var(--clr-light-gray);
+    background: linear-gradient(
+      to bottom right,
+      rgba(0, 228, 245, 0.9),
+      rgba(191, 0, 230, 0.9),
+      rgba(143, 252, 0, 0.9)
+    );
+    border-radius: 10px;
+    width: 100%;
+    max-width: 50rem;
+    margin: auto;
+    margin-bottom: 2rem;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+    aspect-ratio: 16/9;
+    position: relative;
+
+    #my-player {
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+      height: auto;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    iframe {
+      border: none;
+    }
+
+    .video-source-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      width: 100%;
+      padding: 0.25rem;
+
+      .video-source-switcher__button {
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        background: rgba(15, 15, 15, 0.5);
+        color: #fff;
+        border-radius: 999px;
+        padding: 0.45rem 0.9rem;
+        font: inherit;
+        font-size: 0.85rem;
+        cursor: pointer;
+        transition:
+          transform 0.2s ease,
+          background-color 0.2s ease,
+          color 0.2s ease,
+          border-color 0.2s ease;
+
+        &:hover,
+        &:focus-visible {
+          transform: translateY(-1px);
+          background: rgba(255, 255, 255, 0.2);
+          border-color: rgba(255, 255, 255, 0.8);
+          outline: none;
+        }
+
+        &.is-active {
+          background: rgba(255, 255, 255, 0.94);
+          color: #111;
+          border-color: rgba(255, 255, 255, 0.94);
+        }
+      }
+    }
+  }
+
+  .video-info {
+    text-align: center;
+    max-width: 50rem;
+    margin: auto;
+
+    hr {
+      border: none;
+      border-bottom: 1px solid var(--clr-primary);
+      margin: 0.3rem;
+    }
+
+    .video-title {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .video-secondary-title {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-top: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .release-date {
+      font-size: 0.9rem;
+      opacity: 0.5;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+
+    .video-description {
+      margin-top: 1rem;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+  }
+}
+
